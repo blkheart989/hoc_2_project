@@ -1,0 +1,1 @@
+<!-- Footer is now included in header, this file can be empty or removed -->
